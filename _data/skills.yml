@@ -1,0 +1,17 @@
+- category: 程式語言
+  items: [Python, Golang, Java, JavaScript / TypeScript, Shell]
+
+- category: 後端與框架
+  items: [FastAPI, Flask, Angular, PostgreSQL, Redis, Apache Kafka, MLFlow]
+
+- category: DevOps
+  items: [Docker, Kubernetes, ArgoCD, Ansible, AWS, Airflow, Grafana & Alloy, Quay / Harbor, Azure Pipeline]
+
+- category: AI / LLM
+  items: [Claude Code, LiteLLM, FastMCP, RAG]
+
+- category: 通訊協定
+  items: [HTTP/HTTPS, WebSocket, MQTT, Modbus]
+
+- category: 認證
+  items: [iPAS AI 應用規劃師（中級）, Azure AI-102, Azure DP-100]

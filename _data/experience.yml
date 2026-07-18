@@ -1,0 +1,32 @@
+- company: 開必拓數據股份有限公司
+  title: 資深後端工程師（兼產品負責人 PO）
+  period: 2023/7 – 現在
+  location: 新竹市
+  points:
+    - 主導核心檢測系統後端架構，以 Nginx、Flask、FastAPI 設計微服務並完成新一代 RESTful API 重構；資料調閱 API 回應時間自 180 秒優化至 20 秒。
+    - 兼任 Product Owner，帶領 TE 與 RD 共 6 人跨職能團隊，撰寫 PRD 與使用者流程，並以 Scrum、Kanban 與 GitFlow 優化開發、測試與發佈流程。
+    - 開發 LLM 產品：設計聊天 Agent 讓客戶以自然語言查詢生產與檢測資料；建立內部 Claude Skill 共享平台，串接 Claude 與 Notion 加速文件流程。
+    - 完成客戶 MES 系統與工業 PLC 裝置串接，實作 MQTT 與 WebSocket 應用於設備狀態推播與產線監控。
+    - 以 Apache Airflow 建置 ETL 資料清洗與 AI 模型重判流程，運用 AWS（Cognito/EC2/S3/Route53）與 Ansible 自動化部署。
+  tags: [Python, FastAPI, PostgreSQL, AWS, DevOps, LLM]
+
+- company: 玉山商業銀行
+  title: 資深工程師（智能金融處）
+  period: 2022/1 – 2023/6
+  location: 台北市
+  points:
+    - 以 Python、FastAPI、Kafka、Redis 與 PostgreSQL 開發 7x24 不中斷後端 API 系統；主導語音 OTP 系統開發，透過資源優化將 API 回應速度提升 30%。
+    - 獨立開發 JWT 認證服務與自助化申請系統，與外部供應商協作完成設計與整合，強化系統安全性與使用體驗。
+    - 基於 Kubernetes 與 ArgoCD 維運機器學習平台，協助 AI 服務上線與監控，確保平台 7x24 穩定運行。
+    - 獨立維護 Quay 容器儲存倉庫，開發自動化空間維運與安全掃描報表機制。
+  tags: [Python, Kafka, Kubernetes, FastAPI, Redis]
+
+- company: Apache Software Foundation
+  title: Committer（遠端協作）
+  period: 2021/1 – 2023/1
+  location: Remote
+  points:
+    - 遠端參與 Apache 頂級開源專案，與來自各地的工程師協作開發大型系統，於 2021 年 3 月獲頒 Committer 資格。
+    - Apache Submarine（機器學習平台）：負責 Angular 前端與 Java 後端開發，主導模型管理機制（整合 MLFlow 與 minIO），完成 Kubernetes Helm 部署與 Python SDK。
+    - Apache YuniKorn（K8s 資源調度器）：開發 Angular 資源監控 Dashboard，建置 GitHub Actions CI Pipeline 自動化前端建構與測試。
+  tags: [Java, Angular, Kubernetes, Golang, MLFlow]

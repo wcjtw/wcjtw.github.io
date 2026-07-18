@@ -1,0 +1,17 @@
+# 網站基本設定
+title: 阮文謙
+tagline: Apache Committer · Backend · DevOps
+description: 阮文謙（Wen-Chien Juan）— Apache Committer，專注後端開發與 DevOps。個人簡介、工作經歷、專案與聯絡方式。
+url: "https://wcjtw.github.io"
+lang: zh-Hant
+timezone: Asia/Taipei
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

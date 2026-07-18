@@ -1,0 +1,105 @@
+---
+layout: default
+---
+
+<section class="hero" id="about">
+  <h1>阮文謙 <span class="en-name">Wen-Chien Juan</span></h1>
+  <p class="tagline">{{ site.tagline }}</p>
+  <ul class="hero-tags">
+    <li>Apache Committer</li>
+    <li>Full-Stack</li>
+    <li>DevOps</li>
+  </ul>
+  <p class="intro">Apache Committer，專注後端開發與 DevOps，具備從開源社群、金融大型企業到 AI 新創的完整歷練。曾於 Apache 頂級專案 Submarine、YuniKorn 遠端協作開發，2021 年獲頒 Committer。現任 AI 瑕疵檢測新創資深後端工程師兼產品負責人（PO），主導核心系統架構、LLM 產品開發與跨職能團隊協調，持續往系統架構與產品管理發展。</p>
+  <div class="hero-actions">
+    <a class="button primary" href="#contact">與我聯絡</a>
+    <a class="button" href="https://github.com/wcjtw" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>經歷</h2>
+  <ul class="timeline">
+    {% for job in site.data.experience %}
+    <li class="timeline-item">
+      <div class="timeline-meta">
+        {{ job.period }}
+        {% if job.location %}<span class="timeline-location">{{ job.location }}</span>{% endif %}
+      </div>
+      <div class="timeline-body">
+        <h3>{{ job.title }} · {{ job.company }}</h3>
+        <ul>
+          {% for point in job.points %}
+          <li>{{ point }}</li>
+          {% endfor %}
+        </ul>
+        {% if job.tags %}
+        <ul class="tag-list">
+          {% for tag in job.tags %}
+          <li>{{ tag }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="education">
+  <h2>學歷</h2>
+  <ul class="edu-list">
+    <li>
+      <span class="edu-period">2019 – 2021</span>
+      <span>國立臺中教育大學 資訊工程學系 碩士</span>
+    </li>
+    <li>
+      <span class="edu-period">2015 – 2019</span>
+      <span>國立臺中教育大學 資訊工程學系 學士</span>
+    </li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>專案</h2>
+  <ul class="project-list">
+    {% for project in site.data.projects %}
+    <li class="project-item">
+      <a href="{{ project.url }}" target="_blank" rel="noopener">
+        <span class="project-name">{{ project.name }}</span>
+        <span class="project-desc">{{ project.description }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>技能</h2>
+  <dl class="skills">
+    {% for group in site.data.skills %}
+    <div class="skill-group">
+      <dt>{{ group.category }}</dt>
+      <dd>
+        <ul class="tag-list">
+          {% for item in group.items %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section id="contact">
+  <h2>聯絡方式</h2>
+  <ul class="contact-list">
+    {% for link in site.data.social %}
+    <li>
+      <span class="contact-label">{{ link.label }}</span>
+      <a href="{{ link.url }}">{{ link.text }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

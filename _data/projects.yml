@@ -1,0 +1,8 @@
+# 專案作品集：以連結方式呈現
+- name: Apache Submarine
+  description: Apache 頂級專案 — 分散式機器學習平台。以 Committer 身分主導模型管理功能（MLFlow + minIO 整合）、Helm 部署與 Python SDK 開發。
+  url: https://github.com/apache/submarine
+
+- name: Apache YuniKorn
+  description: 專為 Kubernetes 設計的輕量級資源調度器。開發 Angular 資源監控 Dashboard，並建置 GitHub Actions CI Pipeline。
+  url: https://github.com/apache/yunikorn-core

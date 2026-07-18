@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav">
+        <a href="#about">簡介</a>
+        <a href="#experience">經歷</a>
+        <a href="#projects">專案</a>
+        <a href="#skills">技能</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© {{ 'now' | date: '%Y' }} {{ site.title }} · 以 <a href="https://jekyllrb.com/">Jekyll</a> 建置，託管於 <a href="https://pages.github.com/">GitHub Pages</a></p>
+    </div>
+  </footer>
+</body>
+</html>

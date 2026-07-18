@@ -1,0 +1,12 @@
+# 首頁「我在做什麼」三張卡片
+- icon: "{ }"
+  title: 後端與系統架構
+  desc: 用 Python、FastAPI 與 PostgreSQL 打造 7x24 不中斷的系統。熱衷效能調校——曾把一支資料 API 的回應時間從 180 秒磨到 20 秒。
+
+- icon: "</>"
+  title: 開源貢獻
+  desc: Apache Committer。在 Submarine 與 YuniKorn 兩個頂級專案與全球工程師遠端協作，從程式碼到設計討論都在公開社群完成。
+
+- icon: "✦"
+  title: AI 與 LLM 產品
+  desc: 身兼產品負責人，打造讓客戶用自然語言查詢產線資料的聊天 Agent，也推動團隊把 Claude 融入日常開發流程。
